@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T20:41:30Z",
+  "updated_utc": "2026-11-30T20:49:56Z",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
   "events": [
     {
@@ -15,7 +15,7 @@
       "type": "NFP",
       "title": "Non-Farm Employment Change",
       "date": "2026-12-04",
-      "forecast": 92.0,
+      "forecast": 94.0,
       "previous": 165.0
     }
   ]
