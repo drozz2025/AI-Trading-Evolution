@@ -1,22 +1,22 @@
 {
-  "updated_utc": "2026-12-06T05:38:55Z",
+  "updated_utc": "2026-12-06T05:47:09Z",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
   "events": [
     {
       "currency": "USD",
       "type": "NFP",
-      "title": "ADP Non-Farm Employment Change",
-      "date": "2026-12-02",
-      "forecast": 80.0,
-      "previous": 86.0
+      "title": "Revised Nonfarm Productivity q/q",
+      "date": "2026-12-08",
+      "forecast": 4.3,
+      "previous": 3.6
     },
     {
       "currency": "USD",
-      "type": "NFP",
-      "title": "Non-Farm Employment Change",
-      "date": "2026-12-04",
-      "forecast": 92.0,
-      "previous": 165.0
+      "type": "CPI",
+      "title": "CPI y/y",
+      "date": "2026-12-10",
+      "forecast": 3.7,
+      "previous": 3.7
     }
   ]
 }
