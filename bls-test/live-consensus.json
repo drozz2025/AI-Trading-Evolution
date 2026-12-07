@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T17:41:36Z",
+  "updated_utc": "2026-12-07T17:50:05Z",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
   "events": [
     {
@@ -7,7 +7,7 @@
       "type": "NFP",
       "title": "Revised Nonfarm Productivity q/q",
       "date": "2026-12-08",
-      "forecast": 4.4,
+      "forecast": 4.5,
       "previous": 3.6
     },
     {
